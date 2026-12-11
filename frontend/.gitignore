@@ -1,3 +1,8 @@
+# Environment-specific local settings
+.env
+.env.*
+!.env.example
+
 # Logs
 logs
 *.log
@@ -7,16 +12,21 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+node_modules/
+dist/
+dist-ssr/
+.vite/
 *.local
+
+# Preserved metadata from the former nested repository
+.git-backup/
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
