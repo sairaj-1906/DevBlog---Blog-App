@@ -1,28 +1,40 @@
-# Environment variables
+# Local environment variables and secrets
 .env
 .env.*
-
 !.env.example
 
-# Python
+# Python cache and build artifacts
 __pycache__/
 *.py[cod]
 *.pyo
+*.pyd
+*.egg-info/
+.Python
+build/
+dist/
 
 # Virtual environments
 .venv/
 venv/
+env/
 
-# Django
+# Django local databases, generated files, and uploaded media
+*.sqlite3
 db.sqlite3
 staticfiles/
 media/
 
-# IDE
+# Preserved metadata from the former nested repository
+.git-backup/
+
+# IDE and OS files
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
 
 # Test and coverage
 .coverage
+coverage.xml
 htmlcov/
 .pytest_cache/
