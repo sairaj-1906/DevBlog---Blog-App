@@ -44,3 +44,7 @@ Thumbs.db
 # IDE files
 .idea/
 .vscode/
+
+# Preserved histories from the former nested repositories
+backend/.git-backup/
+frontend/.git-backup/
